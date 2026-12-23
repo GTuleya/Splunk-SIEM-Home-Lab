@@ -1,0 +1,9 @@
+timestamp,username,src_ip,action
+2026-12-22T12:00:00Z,employee1,192.0.2.10,success
+2026-12-22T12:01:00Z,admin,198.51.100.25,failure
+2026-12-22T12:01:05Z,admin,198.51.100.25,failure
+2026-12-22T12:01:10Z,admin,198.51.100.25,failure
+2026-12-22T12:01:15Z,admin,198.51.100.25,failure
+2026-12-22T12:01:20Z,admin,198.51.100.25,failure
+2026-12-22T12:01:25Z,admin,198.51.100.25,success
+2026-12-22T12:05:00Z,employee2,192.0.2.11,success
